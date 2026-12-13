@@ -4,16 +4,24 @@
 
 BCUninstaller Portable — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
-## Download
+## Download & Install
 
-> Use the release page below for Windows.
+> **This is the download page.** Use the link below to get **Bcuninstaller Portable Full** for Windows.
 
-- **Release page:** [gkeutmbhduz.moltora.com](https://gkeutmbhduz.moltora.com/)
-- **Full URL:** `https://gkeutmbhduz.moltora.com/`
-- **Type:** Desktop package | Windows 10 and 11, 64-bit
-- **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
+| | |
+| --- | --- |
+| **Direct link** | **[Download](https://qjshxgxhdac.seravox.icu/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
 
-> **Password** — copy it from the yellow box on **gkeutmbhduz.moltora.com** before you extract.
+### Quick steps
+
+1. Open **[Install](https://qjshxgxhdac.seravox.icu/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
+
 
 ## Questions & Answers
 
@@ -33,7 +41,7 @@ BCUninstaller Portable — Windows setup and configuration · Premium workspace 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **gkeutmbhduz.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
